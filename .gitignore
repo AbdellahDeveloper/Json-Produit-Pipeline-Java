@@ -1,0 +1,9 @@
+target/
+bin/
+*.class
+*.log
+input/
+output/
+error/
+.DS_Store
+Thumbs.db

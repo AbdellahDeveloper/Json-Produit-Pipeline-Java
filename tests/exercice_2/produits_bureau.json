@@ -1,0 +1,7 @@
+{
+  "produits": [
+    { "Nom": "Bureau Assis-Debout", "Prix": 3200.00, "Description": "Bureau électrique réglable en hauteur" },
+    { "Nom": "Chaise Ergonomique", "Prix": 1850.00, "Description": "Fauteuil de bureau avec soutien lombaire" },
+    { "Nom": "Lampe de Bureau LED", "Prix": 240.00, "Description": "Lampe pliable avec variateur tactile" }
+  ]
+}

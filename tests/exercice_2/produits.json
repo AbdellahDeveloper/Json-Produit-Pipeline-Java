@@ -1,0 +1,24 @@
+{
+  "produits": [
+    { "Nom": "Clavier Mécanique RGB", "Prix": 499.00, "Description": "Clavier gaming switches rouges rétroéclairé" },
+    { "Nom": "Souris Sans Fil Ergonomique", "Prix": 249.50, "Description": "Souris optique 16000 DPI rechargeable" },
+    { "Nom": "Écran IPS 27 Pouces", "Prix": 2199.00, "Description": "Moniteur Full HD 144Hz bords fins" },
+    { "Nom": "Casque Audio Bluetooth", "Prix": 599.00, "Description": "Casque avec réduction active du bruit" },
+    { "Nom": "Disque SSD NVMe 1To", "Prix": 749.00, "Description": "Stockage interne PCIe Gen4 haute vitesse" },
+    { "Nom": "Disque Dur Externe 2To", "Prix": 620.00, "Description": "Sauvegarde portable USB 3.2" },
+    { "Nom": "Webcam Full HD 1080p", "Prix": 329.00, "Description": "Caméra avec microphone stéréo intégré" },
+    { "Nom": "Hub USB-C 7-en-1", "Prix": 279.00, "Description": "Adaptateur HDMI 4K, Ethernet et lecteur SD" },
+    { "Nom": "Microphone USB Studio", "Prix": 680.00, "Description": "Micro à condensateur cardioïde avec trépied" },
+    { "Nom": "Tapis de Souris XXL", "Prix": 119.00, "Description": "Surface micro-tissée antidérapante 90x40cm" },
+    { "Nom": "Support PC Portable Alu", "Prix": 189.00, "Description": "Support ventilé réglable en hauteur" },
+    { "Nom": "Chargeur GaN 100W", "Prix": 349.00, "Description": "Chargeur rapide multi-ports USB-C et USB-A" },
+    { "Nom": "Clé USB 128Go", "Prix": 135.00, "Description": "Mémoire flash métal USB 3.1" },
+    { "Nom": "Routeur Wi-Fi 6", "Prix": 890.00, "Description": "Routeur double bande AX3000 haute portée" },
+    { "Nom": "Répéteur Wi-Fi Mesh", "Prix": 410.00, "Description": "Extension de couverture réseau domestique" },
+    { "Nom": "Onduleur 800VA", "Prix": 790.00, "Description": "Protection contre coupures et surtensions" },
+    { "Nom": "Câble HDMI 2.1 2m", "Prix": 85.00, "Description": "Câble tressé compatible 4K 120Hz et 8K" },
+    { "Nom": "Station d'Accueil USB-C", "Prix": 1150.00, "Description": "Dock double écran avec alimentation 85W" },
+    { "Nom": "Lampe Barre d'Écran LED", "Prix": 299.00, "Description": "Éclairage asymétrique anti-reflet réglable" },
+    { "Nom": "Ventilateur Refroidisseur PC", "Prix": 225.00, "Description": "Base ventilée silencieuse pour ordinateur portable" }
+  ]
+}

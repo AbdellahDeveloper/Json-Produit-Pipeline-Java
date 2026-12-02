@@ -1,0 +1,5 @@
+{
+  "produits": [
+    { "Nom": "Prix Texte", "Prix": "pas_un_nombre", "Description": "Type invalide pour Prix" }
+  ]
+}

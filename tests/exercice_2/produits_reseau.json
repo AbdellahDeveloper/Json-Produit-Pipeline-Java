@@ -1,0 +1,6 @@
+{
+  "produits": [
+    { "Nom": "Switch Gigabit 8 Ports", "Prix": 310.00, "Description": "Switch réseau métallique non administrable" },
+    { "Nom": "Câble Ethernet Cat6 10m", "Prix": 75.00, "Description": "Câble RJ45 blindé haute performance" }
+  ]
+}
